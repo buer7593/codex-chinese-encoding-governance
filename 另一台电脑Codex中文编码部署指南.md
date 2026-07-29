@@ -29,7 +29,7 @@ pwsh.exe        = PowerShell 7
 把整个 `Codex中文编码治理` 文件夹复制到另一台电脑：
 
 ```text
-G:\Wrok\Codex中文编码治理
+G:\Wrok\提效工具目录\Codex中文编码治理
 ```
 
 至少应包含：
@@ -163,7 +163,7 @@ charset = utf-8-bom
 分别在 Windows PowerShell 5.1 和 PowerShell 7 中执行：
 
 ```powershell
-& 'G:\Wrok\Codex中文编码治理\验证编码环境.ps1'
+& 'G:\Wrok\提效工具目录\Codex中文编码治理\验证编码环境.ps1'
 ```
 
 预期结果：
@@ -179,7 +179,7 @@ ChineseTextPass : True
 检查任意文件的 BOM 和 UTF-8 有效性：
 
 ```powershell
-& 'G:\Wrok\Codex中文编码治理\检测文本编码.ps1' -Path '需要检查的文件'
+& 'G:\Wrok\提效工具目录\Codex中文编码治理\检测文本编码.ps1' -Path '需要检查的文件'
 ```
 
 检测结果为 `Not valid UTF-8` 时，不代表文件一定损坏；它可能是 GBK、其他旧编码或二进制文件。未经确认不要覆盖。
@@ -229,4 +229,3 @@ $OutputEncoding.WebName
 - 中文样本能被两种 PowerShell 正确读取。
 - 项目根目录存在 `.editorconfig`。
 - 未对任何原有 GBK 或未知编码文件进行未经确认的批量转码。
-
