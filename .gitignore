@@ -1,0 +1,12 @@
+# Local and generated files
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+Thumbs.db
+Desktop.ini
+.tools_runtime/
+__pycache__/
+*.pyc
+

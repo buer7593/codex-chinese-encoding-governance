@@ -1,0 +1,13 @@
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+
+[*.{bat,cmd}]
+end_of_line = crlf
+
+# Windows PowerShell 5.1 needs a BOM to parse scripts containing non-ASCII text.
+[*.ps1]
+charset = utf-8-bom
